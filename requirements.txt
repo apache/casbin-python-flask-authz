@@ -8,8 +8,6 @@ blinker==1.9.0
     # via flask
 click==8.2.1
     # via flask
-colorama==0.4.6
-    # via click
 flask==3.1.1
     # via -r requirements.in
 itsdangerous==2.2.0
@@ -23,7 +21,7 @@ markupsafe==3.0.2
     #   werkzeug
 pycasbin==2.0.0
     # via -r requirements.in
-pyjwt==2.10.1
+pyjwt==2.12.0
     # via -r requirements.in
 simpleeval==1.0.3
     # via pycasbin
